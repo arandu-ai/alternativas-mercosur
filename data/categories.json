@@ -1,0 +1,92 @@
+[
+  {
+    "id": "payments",
+    "icon": "💳",
+    "name": { "pt": "Serviços de Pagamento", "es": "Servicios de Pago", "en": "Payment Services" },
+    "description": { "pt": "Soluções de pagamento digital e processamento de transações", "es": "Soluciones de pago digital y procesamiento de transacciones", "en": "Digital payment solutions and transaction processing" }
+  },
+  {
+    "id": "ecommerce",
+    "icon": "🛒",
+    "name": { "pt": "E-Commerce", "es": "Comercio Electrónico", "en": "E-Commerce" },
+    "description": { "pt": "Plataformas para criação e gestão de lojas virtuais", "es": "Plataformas para creación y gestión de tiendas virtuales", "en": "Platforms for creating and managing online stores" }
+  },
+  {
+    "id": "cloud",
+    "icon": "☁️",
+    "name": { "pt": "Cloud & Hospedagem", "es": "Cloud & Hosting", "en": "Cloud & Hosting" },
+    "description": { "pt": "Serviços de hospedagem, cloud computing e infraestrutura", "es": "Servicios de hosting, cloud computing e infraestructura", "en": "Hosting, cloud computing and infrastructure services" }
+  },
+  {
+    "id": "messaging",
+    "icon": "💬",
+    "name": { "pt": "Mensagens & Chat", "es": "Mensajería & Chat", "en": "Messaging & Chat" },
+    "description": { "pt": "Plataformas de comunicação e mensagens empresariais", "es": "Plataformas de comunicación y mensajería empresarial", "en": "Communication and business messaging platforms" }
+  },
+  {
+    "id": "fintech",
+    "icon": "🏦",
+    "name": { "pt": "Fintech & Bancos Digitais", "es": "Fintech & Bancos Digitales", "en": "Fintech & Digital Banking" },
+    "description": { "pt": "Bancos digitais, investimentos e serviços financeiros inovadores", "es": "Bancos digitales, inversiones y servicios financieros innovadores", "en": "Digital banks, investments and innovative financial services" }
+  },
+  {
+    "id": "food-delivery",
+    "icon": "🍔",
+    "name": { "pt": "Delivery de Comida", "es": "Delivery de Comida", "en": "Food Delivery" },
+    "description": { "pt": "Plataformas de entrega de alimentos e restaurantes", "es": "Plataformas de entrega de alimentos y restaurantes", "en": "Food and restaurant delivery platforms" }
+  },
+  {
+    "id": "ride-hailing",
+    "icon": "🚗",
+    "name": { "pt": "Transporte & Mobilidade", "es": "Transporte & Movilidad", "en": "Ride-Hailing & Mobility" },
+    "description": { "pt": "Aplicativos de transporte e mobilidade urbana", "es": "Aplicaciones de transporte y movilidad urbana", "en": "Transportation and urban mobility apps" }
+  },
+  {
+    "id": "video-streaming",
+    "icon": "📺",
+    "name": { "pt": "Streaming de Vídeo", "es": "Streaming de Video", "en": "Video Streaming" },
+    "description": { "pt": "Plataformas de streaming de vídeo e conteúdo audiovisual", "es": "Plataformas de streaming de video y contenido audiovisual", "en": "Video streaming and audiovisual content platforms" }
+  },
+  {
+    "id": "music-streaming",
+    "icon": "🎵",
+    "name": { "pt": "Streaming de Música", "es": "Streaming de Música", "en": "Music Streaming" },
+    "description": { "pt": "Plataformas de streaming e distribuição de música", "es": "Plataformas de streaming y distribución de música", "en": "Music streaming and distribution platforms" }
+  },
+  {
+    "id": "project-management",
+    "icon": "📋",
+    "name": { "pt": "Gestão de Projetos", "es": "Gestión de Proyectos", "en": "Project Management" },
+    "description": { "pt": "Ferramentas de gestão de projetos, tarefas e processos empresariais", "es": "Herramientas de gestión de proyectos, tareas y procesos empresariales", "en": "Project, task and business process management tools" }
+  },
+  {
+    "id": "edtech",
+    "icon": "🎓",
+    "name": { "pt": "EdTech & Educação", "es": "EdTech & Educación", "en": "EdTech & Education" },
+    "description": { "pt": "Plataformas de educação online e tecnologia educacional", "es": "Plataformas de educación online y tecnología educativa", "en": "Online education and educational technology platforms" }
+  },
+  {
+    "id": "hr",
+    "icon": "👥",
+    "name": { "pt": "RH & Recrutamento", "es": "RRHH & Reclutamiento", "en": "HR & Recruitment" },
+    "description": { "pt": "Plataformas de recrutamento, gestão de pessoas e RH", "es": "Plataformas de reclutamiento, gestión de personas y RRHH", "en": "Recruitment, people management and HR platforms" }
+  },
+  {
+    "id": "email",
+    "icon": "📧",
+    "name": { "pt": "E-mail", "es": "Correo Electrónico", "en": "Email" },
+    "description": { "pt": "Serviços de e-mail profissional e corporativo", "es": "Servicios de correo electrónico profesional y corporativo", "en": "Professional and corporate email services" }
+  },
+  {
+    "id": "marketing",
+    "icon": "📢",
+    "name": { "pt": "Marketing & CRM", "es": "Marketing & CRM", "en": "Marketing & CRM" },
+    "description": { "pt": "Ferramentas de marketing digital, automação e CRM", "es": "Herramientas de marketing digital, automatización y CRM", "en": "Digital marketing, automation and CRM tools" }
+  },
+  {
+    "id": "erp",
+    "icon": "🏢",
+    "name": { "pt": "Sistemas ERP", "es": "Sistemas ERP", "en": "ERP Systems" },
+    "description": { "pt": "Sistemas integrados de gestão empresarial", "es": "Sistemas integrados de gestión empresarial", "en": "Enterprise resource planning systems" }
+  }
+]

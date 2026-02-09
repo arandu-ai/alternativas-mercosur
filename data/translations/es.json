@@ -1,0 +1,81 @@
+{
+  "nav": {
+    "home": "Inicio",
+    "categories": "Categorías",
+    "about": "Acerca de"
+  },
+  "hero": {
+    "title_pre": "Descubre alternativas digitales del ",
+    "title_highlight": "Mercosur",
+    "subtitle": "Encuentra productos y servicios digitales de países del Mercosur. Apoya la innovación local y la soberanía de datos.",
+    "cta": "Explorar Categorías"
+  },
+  "search": {
+    "placeholder": "Buscar productos...",
+    "results_title": "Resultados para",
+    "no_results": "No se encontraron resultados para",
+    "try_again": "Intenta buscar con otros términos.",
+    "results_count": "{count} resultado(s) encontrado(s)"
+  },
+  "stats": {
+    "products": "Productos",
+    "categories": "Categorías",
+    "countries": "Países"
+  },
+  "why": {
+    "title": "¿Por qué elegir alternativas del Mercosur?",
+    "sovereignty_title": "Soberanía de Datos",
+    "sovereignty_desc": "Mantén tus datos en la región con empresas que siguen legislaciones locales de protección de datos.",
+    "innovation_title": "Innovación Local",
+    "innovation_desc": "Apoya el ecosistema tecnológico regional y contribuye al crecimiento económico local.",
+    "integration_title": "Integración Regional",
+    "integration_desc": "Productos pensados para las necesidades específicas del mercado latinoamericano."
+  },
+  "featured": {
+    "title": "Categorías Destacadas",
+    "view_all": "Ver todas →"
+  },
+  "categories_page": {
+    "title": "Todas las Categorías",
+    "subtitle": "Explora todas las categorías de productos y servicios digitales del Mercosur.",
+    "products_count": "{count} productos"
+  },
+  "category_detail": {
+    "products_count": "{count} productos en esta categoría",
+    "filter_open_source": "Open Source",
+    "filter_free_plan": "Plan Gratuito",
+    "filter_mercosul_hosted": "Alojado en Mercosur",
+    "sort_name_asc": "Nombre (A-Z)",
+    "sort_name_desc": "Nombre (Z-A)",
+    "sort_newest": "Más Recientes",
+    "sort_oldest": "Más Antiguos",
+    "no_products": "No se encontraron productos con esos filtros.",
+    "visit_website": "Visitar",
+    "founded": "Fundado en"
+  },
+  "about": {
+    "title": "Acerca de Mercosul Alternatives",
+    "mission_title": "Nuestra Misión",
+    "mission_text": "Mercosul Alternatives es un catálogo abierto de productos y servicios digitales creados en países del Mercosur. Nuestro objetivo es ayudar a personas y empresas a descubrir alternativas regionales a productos de tecnología globales, apoyando la innovación local y la soberanía digital.",
+    "criteria_title": "Criterios de Inclusión",
+    "criteria_1": "El producto o servicio debe ser originario de un país miembro o asociado del Mercosur",
+    "criteria_2": "Debe ser un producto digital (software, plataforma o servicio en línea)",
+    "criteria_3": "Debe estar activo y en operación",
+    "criteria_4": "Debe tener relevancia en el mercado regional",
+    "contribute_title": "Cómo Contribuir",
+    "contribute_text": "Este es un proyecto de código abierto. Puedes contribuir sugiriendo nuevos productos, corrigiendo información o mejorando el sitio.",
+    "countries_title": "Países del Mercosur",
+    "full_members": "Miembros Plenos",
+    "associate_members": "Miembros Asociados"
+  },
+  "footer": {
+    "tagline": "Descubriendo alternativas digitales regionales"
+  },
+  "common": {
+    "back": "Volver",
+    "loading": "Cargando...",
+    "not_found": "Página no encontrada",
+    "not_found_text": "La página que buscas no existe.",
+    "go_home": "Ir al Inicio"
+  }
+}

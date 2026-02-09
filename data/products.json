@@ -1,0 +1,982 @@
+[
+  {
+    "id": "mercado-pago",
+    "name": "Mercado Pago",
+    "category_ids": ["payments"],
+    "country_code": "AR",
+    "website": "https://www.mercadopago.com",
+    "year_founded": 2004,
+    "badges": { "open_source": false, "free_plan": true, "mercosul_hosted": true },
+    "description": {
+      "pt": "Plataforma de pagamentos digitais do Mercado Livre, oferecendo carteira digital, QR Code e soluções para e-commerce.",
+      "es": "Plataforma de pagos digitales de Mercado Libre, ofreciendo billetera digital, QR Code y soluciones para e-commerce.",
+      "en": "Digital payments platform by Mercado Libre, offering digital wallet, QR Code and e-commerce solutions."
+    }
+  },
+  {
+    "id": "pagseguro",
+    "name": "PagSeguro",
+    "category_ids": ["payments"],
+    "country_code": "BR",
+    "website": "https://pagseguro.uol.com.br",
+    "year_founded": 2006,
+    "badges": { "open_source": false, "free_plan": true, "mercosul_hosted": true },
+    "description": {
+      "pt": "Solução completa de pagamentos com maquininhas, conta digital e gateway para e-commerce.",
+      "es": "Solución completa de pagos con terminales, cuenta digital y gateway para e-commerce.",
+      "en": "Complete payment solution with card terminals, digital account and e-commerce gateway."
+    }
+  },
+  {
+    "id": "picpay",
+    "name": "PicPay",
+    "category_ids": ["payments", "fintech"],
+    "country_code": "BR",
+    "website": "https://picpay.com",
+    "year_founded": 2012,
+    "badges": { "open_source": false, "free_plan": true, "mercosul_hosted": true },
+    "description": {
+      "pt": "Carteira digital para pagamentos, transferências e cashback entre pessoas e estabelecimentos.",
+      "es": "Billetera digital para pagos, transferencias y cashback entre personas y establecimientos.",
+      "en": "Digital wallet for payments, transfers and cashback between people and businesses."
+    }
+  },
+  {
+    "id": "stone",
+    "name": "Stone",
+    "category_ids": ["payments"],
+    "country_code": "BR",
+    "website": "https://www.stone.com.br",
+    "year_founded": 2012,
+    "badges": { "open_source": false, "free_plan": false, "mercosul_hosted": true },
+    "description": {
+      "pt": "Empresa de tecnologia financeira focada em soluções de pagamento para lojistas e empreendedores.",
+      "es": "Empresa de tecnología financiera enfocada en soluciones de pago para comerciantes y emprendedores.",
+      "en": "Fintech company focused on payment solutions for merchants and entrepreneurs."
+    }
+  },
+  {
+    "id": "ebanx",
+    "name": "EBANX",
+    "category_ids": ["payments"],
+    "country_code": "BR",
+    "website": "https://www.ebanx.com",
+    "year_founded": 2012,
+    "badges": { "open_source": false, "free_plan": false, "mercosul_hosted": true },
+    "description": {
+      "pt": "Gateway de pagamentos que conecta empresas globais com métodos de pagamento da América Latina.",
+      "es": "Gateway de pagos que conecta empresas globales con métodos de pago de América Latina.",
+      "en": "Payment gateway connecting global companies with Latin American payment methods."
+    }
+  },
+  {
+    "id": "pomelo",
+    "name": "Pomelo",
+    "category_ids": ["payments", "fintech"],
+    "country_code": "AR",
+    "website": "https://pomelo.la",
+    "year_founded": 2021,
+    "badges": { "open_source": false, "free_plan": false, "mercosul_hosted": true },
+    "description": {
+      "pt": "Infraestrutura fintech para emissão de cartões e processamento de pagamentos na América Latina.",
+      "es": "Infraestructura fintech para emisión de tarjetas y procesamiento de pagos en América Latina.",
+      "en": "Fintech infrastructure for card issuing and payment processing in Latin America."
+    }
+  },
+  {
+    "id": "mercado-libre",
+    "name": "Mercado Libre",
+    "category_ids": ["ecommerce"],
+    "country_code": "AR",
+    "website": "https://www.mercadolivre.com.br",
+    "year_founded": 1999,
+    "badges": { "open_source": false, "free_plan": true, "mercosul_hosted": true },
+    "description": {
+      "pt": "Maior marketplace da América Latina, conectando milhões de compradores e vendedores.",
+      "es": "El mayor marketplace de América Latina, conectando millones de compradores y vendedores.",
+      "en": "Largest marketplace in Latin America, connecting millions of buyers and sellers."
+    }
+  },
+  {
+    "id": "nuvemshop",
+    "name": "Nuvemshop",
+    "category_ids": ["ecommerce"],
+    "country_code": "AR",
+    "website": "https://www.nuvemshop.com.br",
+    "year_founded": 2010,
+    "badges": { "open_source": false, "free_plan": true, "mercosul_hosted": true },
+    "description": {
+      "pt": "Plataforma de e-commerce líder na América Latina para criação de lojas virtuais profissionais.",
+      "es": "Plataforma de e-commerce líder en América Latina para creación de tiendas virtuales profesionales.",
+      "en": "Leading e-commerce platform in Latin America for creating professional online stores."
+    }
+  },
+  {
+    "id": "vtex",
+    "name": "VTEX",
+    "category_ids": ["ecommerce"],
+    "country_code": "BR",
+    "website": "https://vtex.com",
+    "year_founded": 2000,
+    "badges": { "open_source": false, "free_plan": false, "mercosul_hosted": true },
+    "description": {
+      "pt": "Plataforma de comércio digital enterprise para grandes marcas e varejistas.",
+      "es": "Plataforma de comercio digital enterprise para grandes marcas y minoristas.",
+      "en": "Enterprise digital commerce platform for large brands and retailers."
+    }
+  },
+  {
+    "id": "tray",
+    "name": "Tray",
+    "category_ids": ["ecommerce"],
+    "country_code": "BR",
+    "website": "https://www.tray.com.br",
+    "year_founded": 2003,
+    "badges": { "open_source": false, "free_plan": false, "mercosul_hosted": true },
+    "description": {
+      "pt": "Plataforma de e-commerce com soluções completas para pequenas e médias empresas.",
+      "es": "Plataforma de e-commerce con soluciones completas para pequeñas y medianas empresas.",
+      "en": "E-commerce platform with complete solutions for small and medium businesses."
+    }
+  },
+  {
+    "id": "loja-integrada",
+    "name": "Loja Integrada",
+    "category_ids": ["ecommerce"],
+    "country_code": "BR",
+    "website": "https://lojaintegrada.com.br",
+    "year_founded": 2013,
+    "badges": { "open_source": false, "free_plan": true, "mercosul_hosted": true },
+    "description": {
+      "pt": "Plataforma gratuita para criação de lojas virtuais com planos acessíveis.",
+      "es": "Plataforma gratuita para creación de tiendas virtuales con planes accesibles.",
+      "en": "Free platform for creating online stores with affordable plans."
+    }
+  },
+  {
+    "id": "olist",
+    "name": "Olist",
+    "category_ids": ["ecommerce"],
+    "country_code": "BR",
+    "website": "https://olist.com",
+    "year_founded": 2015,
+    "badges": { "open_source": false, "free_plan": false, "mercosul_hosted": true },
+    "description": {
+      "pt": "Ecossistema de e-commerce que simplifica a venda em múltiplos marketplaces.",
+      "es": "Ecosistema de e-commerce que simplifica la venta en múltiples marketplaces.",
+      "en": "E-commerce ecosystem that simplifies selling across multiple marketplaces."
+    }
+  },
+  {
+    "id": "magalu-cloud",
+    "name": "Magalu Cloud",
+    "category_ids": ["cloud"],
+    "country_code": "BR",
+    "website": "https://magalucloud.com.br",
+    "year_founded": 2023,
+    "badges": { "open_source": false, "free_plan": true, "mercosul_hosted": true },
+    "description": {
+      "pt": "Plataforma de cloud computing brasileira do Magazine Luiza, com servidores virtuais, armazenamento e IA, totalmente hospedada no Brasil.",
+      "es": "Plataforma de cloud computing brasileña de Magazine Luiza, con servidores virtuales, almacenamiento e IA, totalmente alojada en Brasil.",
+      "en": "Brazilian cloud computing platform by Magazine Luiza, with virtual servers, storage and AI, fully hosted in Brazil."
+    }
+  },
+  {
+    "id": "locaweb",
+    "name": "Locaweb",
+    "category_ids": ["cloud", "email"],
+    "country_code": "BR",
+    "website": "https://www.locaweb.com.br",
+    "year_founded": 1998,
+    "badges": { "open_source": false, "free_plan": false, "mercosul_hosted": true },
+    "description": {
+      "pt": "Maior empresa de hospedagem e serviços de internet do Brasil, com cloud, email e domínios.",
+      "es": "Mayor empresa de hosting y servicios de internet de Brasil, con cloud, email y dominios.",
+      "en": "Largest hosting and internet services company in Brazil, with cloud, email and domains."
+    }
+  },
+  {
+    "id": "kinghost",
+    "name": "KingHost",
+    "category_ids": ["cloud", "email"],
+    "country_code": "BR",
+    "website": "https://king.host",
+    "year_founded": 2006,
+    "badges": { "open_source": false, "free_plan": false, "mercosul_hosted": true },
+    "description": {
+      "pt": "Provedor de hospedagem e cloud computing com data centers no Brasil.",
+      "es": "Proveedor de hosting y cloud computing con data centers en Brasil.",
+      "en": "Hosting and cloud computing provider with data centers in Brazil."
+    }
+  },
+  {
+    "id": "skyone",
+    "name": "Skyone",
+    "category_ids": ["cloud"],
+    "country_code": "BR",
+    "website": "https://skyone.solutions",
+    "year_founded": 2012,
+    "badges": { "open_source": false, "free_plan": false, "mercosul_hosted": true },
+    "description": {
+      "pt": "Plataforma de cloud computing e automação de infraestrutura para empresas.",
+      "es": "Plataforma de cloud computing y automatización de infraestructura para empresas.",
+      "en": "Cloud computing and infrastructure automation platform for businesses."
+    }
+  },
+  {
+    "id": "totvs-cloud",
+    "name": "TOTVS Cloud",
+    "category_ids": ["cloud"],
+    "country_code": "BR",
+    "website": "https://www.totvs.com/cloud",
+    "year_founded": 2015,
+    "badges": { "open_source": false, "free_plan": false, "mercosul_hosted": true },
+    "description": {
+      "pt": "Serviços de cloud computing da TOTVS com infraestrutura e data centers no Brasil.",
+      "es": "Servicios de cloud computing de TOTVS con infraestructura y data centers en Brasil.",
+      "en": "TOTVS cloud computing services with infrastructure and data centers in Brazil."
+    }
+  },
+  {
+    "id": "uol-host",
+    "name": "UOL Host",
+    "category_ids": ["cloud", "email"],
+    "country_code": "BR",
+    "website": "https://uolhost.uol.com.br",
+    "year_founded": 2000,
+    "badges": { "open_source": false, "free_plan": false, "mercosul_hosted": true },
+    "description": {
+      "pt": "Serviço de hospedagem de sites, domínios e email do portal UOL.",
+      "es": "Servicio de hospedaje de sitios, dominios y email del portal UOL.",
+      "en": "Website hosting, domain and email service from UOL portal."
+    }
+  },
+  {
+    "id": "rocket-chat",
+    "name": "Rocket.Chat",
+    "category_ids": ["messaging"],
+    "country_code": "BR",
+    "website": "https://rocket.chat",
+    "year_founded": 2015,
+    "badges": { "open_source": true, "free_plan": true, "mercosul_hosted": true },
+    "description": {
+      "pt": "Plataforma de comunicação open source para equipes, alternativa ao Slack com controle total dos dados.",
+      "es": "Plataforma de comunicación open source para equipos, alternativa a Slack con control total de datos.",
+      "en": "Open source communication platform for teams, Slack alternative with full data control."
+    }
+  },
+  {
+    "id": "zenvia",
+    "name": "Zenvia",
+    "category_ids": ["messaging", "marketing"],
+    "country_code": "BR",
+    "website": "https://www.zenvia.com",
+    "year_founded": 2003,
+    "badges": { "open_source": false, "free_plan": true, "mercosul_hosted": true },
+    "description": {
+      "pt": "Plataforma unificada de comunicação com SMS, WhatsApp, chatbots e automação de marketing.",
+      "es": "Plataforma unificada de comunicación con SMS, WhatsApp, chatbots y automatización de marketing.",
+      "en": "Unified communication platform with SMS, WhatsApp, chatbots and marketing automation."
+    }
+  },
+  {
+    "id": "rd-station-conversas",
+    "name": "RD Station Conversas",
+    "category_ids": ["messaging"],
+    "country_code": "BR",
+    "website": "https://www.rdstation.com/conversas",
+    "year_founded": 2021,
+    "badges": { "open_source": false, "free_plan": true, "mercosul_hosted": true },
+    "description": {
+      "pt": "Plataforma de atendimento multicanal via WhatsApp, Instagram e Messenger para empresas.",
+      "es": "Plataforma de atención multicanal vía WhatsApp, Instagram y Messenger para empresas.",
+      "en": "Multichannel customer service platform via WhatsApp, Instagram and Messenger for businesses."
+    }
+  },
+  {
+    "id": "blip",
+    "name": "Blip",
+    "category_ids": ["messaging"],
+    "country_code": "BR",
+    "website": "https://www.blip.ai",
+    "year_founded": 2014,
+    "badges": { "open_source": false, "free_plan": true, "mercosul_hosted": true },
+    "description": {
+      "pt": "Plataforma de inteligência conversacional para criação de chatbots e contato inteligente.",
+      "es": "Plataforma de inteligencia conversacional para creación de chatbots y contacto inteligente.",
+      "en": "Conversational intelligence platform for building chatbots and smart contacts."
+    }
+  },
+  {
+    "id": "nubank",
+    "name": "Nubank",
+    "category_ids": ["fintech"],
+    "country_code": "BR",
+    "website": "https://nubank.com.br",
+    "year_founded": 2013,
+    "badges": { "open_source": false, "free_plan": true, "mercosul_hosted": true },
+    "description": {
+      "pt": "Maior banco digital da América Latina, com conta, cartão de crédito e investimentos sem taxas.",
+      "es": "Mayor banco digital de América Latina, con cuenta, tarjeta de crédito e inversiones sin tasas.",
+      "en": "Largest digital bank in Latin America, with account, credit card and fee-free investments."
+    }
+  },
+  {
+    "id": "banco-inter",
+    "name": "Banco Inter",
+    "category_ids": ["fintech"],
+    "country_code": "BR",
+    "website": "https://www.bancointer.com.br",
+    "year_founded": 1994,
+    "badges": { "open_source": false, "free_plan": true, "mercosul_hosted": true },
+    "description": {
+      "pt": "Super app financeiro com conta digital, investimentos, shopping e seguros.",
+      "es": "Super app financiero con cuenta digital, inversiones, shopping y seguros.",
+      "en": "Financial super app with digital account, investments, shopping and insurance."
+    }
+  },
+  {
+    "id": "c6-bank",
+    "name": "C6 Bank",
+    "category_ids": ["fintech"],
+    "country_code": "BR",
+    "website": "https://www.c6bank.com.br",
+    "year_founded": 2018,
+    "badges": { "open_source": false, "free_plan": true, "mercosul_hosted": true },
+    "description": {
+      "pt": "Banco digital completo com conta global, investimentos e cartão sem anuidade.",
+      "es": "Banco digital completo con cuenta global, inversiones y tarjeta sin anualidad.",
+      "en": "Complete digital bank with global account, investments and no-fee card."
+    }
+  },
+  {
+    "id": "uala",
+    "name": "Ualá",
+    "category_ids": ["fintech"],
+    "country_code": "AR",
+    "website": "https://www.uala.com.ar",
+    "year_founded": 2017,
+    "badges": { "open_source": false, "free_plan": true, "mercosul_hosted": true },
+    "description": {
+      "pt": "Fintech argentina com cartão pré-pago, investimentos e serviços financeiros acessíveis.",
+      "es": "Fintech argentina con tarjeta prepaga, inversiones y servicios financieros accesibles.",
+      "en": "Argentine fintech with prepaid card, investments and accessible financial services."
+    }
+  },
+  {
+    "id": "nequi",
+    "name": "Nequi",
+    "category_ids": ["fintech"],
+    "country_code": "CO",
+    "website": "https://www.nequi.com",
+    "year_founded": 2016,
+    "badges": { "open_source": false, "free_plan": true, "mercosul_hosted": true },
+    "description": {
+      "pt": "Plataforma financeira digital colombiana para pagamentos, transferências e poupança.",
+      "es": "Plataforma financiera digital colombiana para pagos, transferencias y ahorro.",
+      "en": "Colombian digital financial platform for payments, transfers and savings."
+    }
+  },
+  {
+    "id": "pagbank",
+    "name": "PagBank",
+    "category_ids": ["fintech"],
+    "country_code": "BR",
+    "website": "https://pagbank.com.br",
+    "year_founded": 2019,
+    "badges": { "open_source": false, "free_plan": true, "mercosul_hosted": true },
+    "description": {
+      "pt": "Banco digital do PagSeguro com conta, cartão e investimentos integrados.",
+      "es": "Banco digital de PagSeguro con cuenta, tarjeta e inversiones integrados.",
+      "en": "PagSeguro's digital bank with integrated account, card and investments."
+    }
+  },
+  {
+    "id": "ifood",
+    "name": "iFood",
+    "category_ids": ["food-delivery"],
+    "country_code": "BR",
+    "website": "https://www.ifood.com.br",
+    "year_founded": 2011,
+    "badges": { "open_source": false, "free_plan": true, "mercosul_hosted": true },
+    "description": {
+      "pt": "Maior plataforma de delivery de comida do Brasil, conectando restaurantes e consumidores.",
+      "es": "Mayor plataforma de delivery de comida de Brasil, conectando restaurantes y consumidores.",
+      "en": "Largest food delivery platform in Brazil, connecting restaurants and consumers."
+    }
+  },
+  {
+    "id": "rappi",
+    "name": "Rappi",
+    "category_ids": ["food-delivery"],
+    "country_code": "CO",
+    "website": "https://www.rappi.com",
+    "year_founded": 2015,
+    "badges": { "open_source": false, "free_plan": true, "mercosul_hosted": true },
+    "description": {
+      "pt": "Super app de delivery com comida, mercado, farmácia e muito mais na América Latina.",
+      "es": "Super app de delivery con comida, mercado, farmacia y mucho más en América Latina.",
+      "en": "Delivery super app with food, groceries, pharmacy and more across Latin America."
+    }
+  },
+  {
+    "id": "aiqfome",
+    "name": "Aiqfome",
+    "category_ids": ["food-delivery"],
+    "country_code": "BR",
+    "website": "https://aiqfome.com",
+    "year_founded": 2007,
+    "badges": { "open_source": false, "free_plan": true, "mercosul_hosted": true },
+    "description": {
+      "pt": "Plataforma de delivery focada em cidades médias e pequenas do Brasil.",
+      "es": "Plataforma de delivery enfocada en ciudades medianas y pequeñas de Brasil.",
+      "en": "Delivery platform focused on medium and small cities in Brazil."
+    }
+  },
+  {
+    "id": "delivery-much",
+    "name": "Delivery Much",
+    "category_ids": ["food-delivery"],
+    "country_code": "BR",
+    "website": "https://www.deliverymuch.com.br",
+    "year_founded": 2014,
+    "badges": { "open_source": false, "free_plan": true, "mercosul_hosted": true },
+    "description": {
+      "pt": "App de delivery de comida focado em cidades do interior do Brasil.",
+      "es": "App de delivery de comida enfocado en ciudades del interior de Brasil.",
+      "en": "Food delivery app focused on inland cities of Brazil."
+    }
+  },
+  {
+    "id": "99",
+    "name": "99",
+    "category_ids": ["ride-hailing"],
+    "country_code": "BR",
+    "website": "https://99app.com",
+    "year_founded": 2012,
+    "badges": { "open_source": false, "free_plan": true, "mercosul_hosted": true },
+    "description": {
+      "pt": "Maior app brasileiro de transporte urbano com corridas particulares e compartilhadas.",
+      "es": "Mayor app brasileño de transporte urbano con viajes particulares y compartidos.",
+      "en": "Largest Brazilian urban transportation app with private and shared rides."
+    }
+  },
+  {
+    "id": "cabify",
+    "name": "Cabify",
+    "category_ids": ["ride-hailing"],
+    "country_code": "AR",
+    "website": "https://cabify.com",
+    "year_founded": 2011,
+    "badges": { "open_source": false, "free_plan": true, "mercosul_hosted": false },
+    "description": {
+      "pt": "Plataforma de mobilidade urbana presente em vários países da América Latina.",
+      "es": "Plataforma de movilidad urbana presente en varios países de América Latina.",
+      "en": "Urban mobility platform present in several Latin American countries."
+    }
+  },
+  {
+    "id": "indrive",
+    "name": "inDrive",
+    "category_ids": ["ride-hailing"],
+    "country_code": "BR",
+    "website": "https://indrive.com",
+    "year_founded": 2013,
+    "badges": { "open_source": false, "free_plan": true, "mercosul_hosted": false },
+    "description": {
+      "pt": "App de transporte com negociação de preço entre passageiro e motorista.",
+      "es": "App de transporte con negociación de precio entre pasajero y conductor.",
+      "en": "Transportation app with price negotiation between passenger and driver."
+    }
+  },
+  {
+    "id": "globoplay",
+    "name": "Globoplay",
+    "category_ids": ["video-streaming"],
+    "country_code": "BR",
+    "website": "https://globoplay.globo.com",
+    "year_founded": 2015,
+    "badges": { "open_source": false, "free_plan": true, "mercosul_hosted": true },
+    "description": {
+      "pt": "Plataforma de streaming da Globo com novelas, séries, filmes e conteúdo ao vivo.",
+      "es": "Plataforma de streaming de Globo con novelas, series, películas y contenido en vivo.",
+      "en": "Globo's streaming platform with soap operas, series, movies and live content."
+    }
+  },
+  {
+    "id": "telecine-play",
+    "name": "Telecine Play",
+    "category_ids": ["video-streaming"],
+    "country_code": "BR",
+    "website": "https://www.telecineplay.com.br",
+    "year_founded": 2016,
+    "badges": { "open_source": false, "free_plan": false, "mercosul_hosted": true },
+    "description": {
+      "pt": "Streaming de filmes com catálogo exclusivo de lançamentos e clássicos do cinema.",
+      "es": "Streaming de películas con catálogo exclusivo de estrenos y clásicos del cine.",
+      "en": "Movie streaming with exclusive catalog of releases and cinema classics."
+    }
+  },
+  {
+    "id": "playplus",
+    "name": "PlayPlus",
+    "category_ids": ["video-streaming"],
+    "country_code": "BR",
+    "website": "https://www.playplus.com",
+    "year_founded": 2019,
+    "badges": { "open_source": false, "free_plan": true, "mercosul_hosted": true },
+    "description": {
+      "pt": "Plataforma de streaming da Record com conteúdo exclusivo, séries e programas ao vivo.",
+      "es": "Plataforma de streaming de Record con contenido exclusivo, series y programas en vivo.",
+      "en": "Record's streaming platform with exclusive content, series and live shows."
+    }
+  },
+  {
+    "id": "sua-musica",
+    "name": "Sua Música",
+    "category_ids": ["music-streaming"],
+    "country_code": "BR",
+    "website": "https://www.suamusica.com.br",
+    "year_founded": 2008,
+    "badges": { "open_source": false, "free_plan": true, "mercosul_hosted": true },
+    "description": {
+      "pt": "Plataforma brasileira de streaming de música focada em artistas regionais e independentes.",
+      "es": "Plataforma brasileña de streaming de música enfocada en artistas regionales e independientes.",
+      "en": "Brazilian music streaming platform focused on regional and independent artists."
+    }
+  },
+  {
+    "id": "palco-mp3",
+    "name": "Palco MP3",
+    "category_ids": ["music-streaming"],
+    "country_code": "BR",
+    "website": "https://www.palcomp3.com.br",
+    "year_founded": 2003,
+    "badges": { "open_source": false, "free_plan": true, "mercosul_hosted": true },
+    "description": {
+      "pt": "Maior plataforma de música independente do Brasil para artistas e bandas.",
+      "es": "Mayor plataforma de música independiente de Brasil para artistas y bandas.",
+      "en": "Largest independent music platform in Brazil for artists and bands."
+    }
+  },
+  {
+    "id": "pipefy",
+    "name": "Pipefy",
+    "category_ids": ["project-management"],
+    "country_code": "BR",
+    "website": "https://www.pipefy.com",
+    "year_founded": 2015,
+    "badges": { "open_source": false, "free_plan": true, "mercosul_hosted": true },
+    "description": {
+      "pt": "Plataforma de automação de processos e workflows para equipes de negócios.",
+      "es": "Plataforma de automatización de procesos y workflows para equipos de negocios.",
+      "en": "Business process automation and workflow platform for business teams."
+    }
+  },
+  {
+    "id": "runrunit",
+    "name": "Runrun.it",
+    "category_ids": ["project-management"],
+    "country_code": "BR",
+    "website": "https://runrun.it",
+    "year_founded": 2012,
+    "badges": { "open_source": false, "free_plan": true, "mercosul_hosted": true },
+    "description": {
+      "pt": "Software de gestão do trabalho com controle de tarefas, tempo e produtividade de equipes.",
+      "es": "Software de gestión del trabajo con control de tareas, tiempo y productividad de equipos.",
+      "en": "Work management software with task, time and team productivity tracking."
+    }
+  },
+  {
+    "id": "conta-azul",
+    "name": "Conta Azul",
+    "category_ids": ["project-management", "erp"],
+    "country_code": "BR",
+    "website": "https://contaazul.com",
+    "year_founded": 2012,
+    "badges": { "open_source": false, "free_plan": false, "mercosul_hosted": true },
+    "description": {
+      "pt": "Sistema de gestão financeira e contábil para micro e pequenas empresas.",
+      "es": "Sistema de gestión financiera y contable para micro y pequeñas empresas.",
+      "en": "Financial and accounting management system for micro and small businesses."
+    }
+  },
+  {
+    "id": "omie",
+    "name": "Omie",
+    "category_ids": ["project-management", "erp"],
+    "country_code": "BR",
+    "website": "https://www.omie.com.br",
+    "year_founded": 2013,
+    "badges": { "open_source": false, "free_plan": false, "mercosul_hosted": true },
+    "description": {
+      "pt": "Sistema ERP na nuvem para gestão completa de pequenas e médias empresas.",
+      "es": "Sistema ERP en la nube para gestión completa de pequeñas y medianas empresas.",
+      "en": "Cloud ERP system for complete management of small and medium businesses."
+    }
+  },
+  {
+    "id": "bling",
+    "name": "Bling",
+    "category_ids": ["project-management", "erp"],
+    "country_code": "BR",
+    "website": "https://www.bling.com.br",
+    "year_founded": 2010,
+    "badges": { "open_source": false, "free_plan": false, "mercosul_hosted": true },
+    "description": {
+      "pt": "Sistema de gestão online para e-commerce com notas fiscais, estoque e vendas.",
+      "es": "Sistema de gestión online para e-commerce con facturas, inventario y ventas.",
+      "en": "Online management system for e-commerce with invoicing, inventory and sales."
+    }
+  },
+  {
+    "id": "hotmart",
+    "name": "Hotmart",
+    "category_ids": ["edtech"],
+    "country_code": "BR",
+    "website": "https://www.hotmart.com",
+    "year_founded": 2011,
+    "badges": { "open_source": false, "free_plan": true, "mercosul_hosted": true },
+    "description": {
+      "pt": "Plataforma global para criação e venda de produtos digitais e cursos online.",
+      "es": "Plataforma global para creación y venta de productos digitales y cursos online.",
+      "en": "Global platform for creating and selling digital products and online courses."
+    }
+  },
+  {
+    "id": "descomplica",
+    "name": "Descomplica",
+    "category_ids": ["edtech"],
+    "country_code": "BR",
+    "website": "https://descomplica.com.br",
+    "year_founded": 2011,
+    "badges": { "open_source": false, "free_plan": true, "mercosul_hosted": true },
+    "description": {
+      "pt": "Plataforma de ensino online com graduação, pós-graduação e preparatórios acessíveis.",
+      "es": "Plataforma de enseñanza online con grado, posgrado y preparatorios accesibles.",
+      "en": "Online education platform with affordable degrees, post-grad and test prep."
+    }
+  },
+  {
+    "id": "platzi",
+    "name": "Platzi",
+    "category_ids": ["edtech"],
+    "country_code": "CO",
+    "website": "https://platzi.com",
+    "year_founded": 2014,
+    "badges": { "open_source": false, "free_plan": true, "mercosul_hosted": true },
+    "description": {
+      "pt": "Plataforma líder em educação de tecnologia e negócios na América Latina.",
+      "es": "Plataforma líder en educación de tecnología y negocios en América Latina.",
+      "en": "Leading technology and business education platform in Latin America."
+    }
+  },
+  {
+    "id": "crehana",
+    "name": "Crehana",
+    "category_ids": ["edtech"],
+    "country_code": "PE",
+    "website": "https://www.crehana.com",
+    "year_founded": 2015,
+    "badges": { "open_source": false, "free_plan": true, "mercosul_hosted": true },
+    "description": {
+      "pt": "Plataforma de educação com cursos de design, marketing e tecnologia.",
+      "es": "Plataforma de educación con cursos de diseño, marketing y tecnología.",
+      "en": "Education platform with design, marketing and technology courses."
+    }
+  },
+  {
+    "id": "alura",
+    "name": "Alura",
+    "category_ids": ["edtech"],
+    "country_code": "BR",
+    "website": "https://www.alura.com.br",
+    "year_founded": 2011,
+    "badges": { "open_source": false, "free_plan": false, "mercosul_hosted": true },
+    "description": {
+      "pt": "Maior plataforma brasileira de cursos de tecnologia com formações completas.",
+      "es": "Mayor plataforma brasileña de cursos de tecnología con formaciones completas.",
+      "en": "Largest Brazilian technology courses platform with complete learning paths."
+    }
+  },
+  {
+    "id": "gupy",
+    "name": "Gupy",
+    "category_ids": ["hr"],
+    "country_code": "BR",
+    "website": "https://www.gupy.io",
+    "year_founded": 2015,
+    "badges": { "open_source": false, "free_plan": false, "mercosul_hosted": true },
+    "description": {
+      "pt": "Plataforma de recrutamento e seleção com inteligência artificial para empresas.",
+      "es": "Plataforma de reclutamiento y selección con inteligencia artificial para empresas.",
+      "en": "AI-powered recruitment and selection platform for companies."
+    }
+  },
+  {
+    "id": "catho",
+    "name": "Catho",
+    "category_ids": ["hr"],
+    "country_code": "BR",
+    "website": "https://www.catho.com.br",
+    "year_founded": 1996,
+    "badges": { "open_source": false, "free_plan": true, "mercosul_hosted": true },
+    "description": {
+      "pt": "Um dos maiores sites de emprego do Brasil, conectando candidatos e empresas.",
+      "es": "Uno de los mayores sitios de empleo de Brasil, conectando candidatos y empresas.",
+      "en": "One of the largest job sites in Brazil, connecting candidates and companies."
+    }
+  },
+  {
+    "id": "vagas",
+    "name": "Vagas.com",
+    "category_ids": ["hr"],
+    "country_code": "BR",
+    "website": "https://www.vagas.com.br",
+    "year_founded": 1999,
+    "badges": { "open_source": false, "free_plan": true, "mercosul_hosted": true },
+    "description": {
+      "pt": "Portal de empregos gratuito para candidatos com milhares de vagas ativas.",
+      "es": "Portal de empleos gratuito para candidatos con miles de vacantes activas.",
+      "en": "Free job portal for candidates with thousands of active positions."
+    }
+  },
+  {
+    "id": "revelo",
+    "name": "Revelo",
+    "category_ids": ["hr"],
+    "country_code": "BR",
+    "website": "https://www.revelo.com.br",
+    "year_founded": 2014,
+    "badges": { "open_source": false, "free_plan": false, "mercosul_hosted": true },
+    "description": {
+      "pt": "Plataforma de recrutamento tech que conecta desenvolvedores a empresas inovadoras.",
+      "es": "Plataforma de reclutamiento tech que conecta desarrolladores a empresas innovadoras.",
+      "en": "Tech recruitment platform connecting developers with innovative companies."
+    }
+  },
+  {
+    "id": "rd-station",
+    "name": "RD Station",
+    "category_ids": ["marketing"],
+    "country_code": "BR",
+    "website": "https://www.rdstation.com",
+    "year_founded": 2011,
+    "badges": { "open_source": false, "free_plan": true, "mercosul_hosted": true },
+    "description": {
+      "pt": "Plataforma líder de automação de marketing e CRM para empresas no Brasil.",
+      "es": "Plataforma líder de automatización de marketing y CRM para empresas en Brasil.",
+      "en": "Leading marketing automation and CRM platform for businesses in Brazil."
+    }
+  },
+  {
+    "id": "sympla",
+    "name": "Sympla",
+    "category_ids": ["marketing"],
+    "country_code": "BR",
+    "website": "https://www.sympla.com.br",
+    "year_founded": 2011,
+    "badges": { "open_source": false, "free_plan": true, "mercosul_hosted": true },
+    "description": {
+      "pt": "Plataforma para criação, divulgação e venda de ingressos para eventos.",
+      "es": "Plataforma para creación, divulgación y venta de entradas para eventos.",
+      "en": "Platform for creating, promoting and selling tickets for events."
+    }
+  },
+  {
+    "id": "dinamize",
+    "name": "Dinamize",
+    "category_ids": ["marketing"],
+    "country_code": "BR",
+    "website": "https://www.dinamize.com.br",
+    "year_founded": 2000,
+    "badges": { "open_source": false, "free_plan": true, "mercosul_hosted": true },
+    "description": {
+      "pt": "Plataforma de email marketing e automação de marketing digital.",
+      "es": "Plataforma de email marketing y automatización de marketing digital.",
+      "en": "Email marketing and digital marketing automation platform."
+    }
+  },
+  {
+    "id": "totvs",
+    "name": "TOTVS",
+    "category_ids": ["erp"],
+    "country_code": "BR",
+    "website": "https://www.totvs.com",
+    "year_founded": 1983,
+    "badges": { "open_source": false, "free_plan": false, "mercosul_hosted": true },
+    "description": {
+      "pt": "Maior empresa de tecnologia do Brasil, líder em sistemas ERP e gestão empresarial.",
+      "es": "Mayor empresa de tecnología de Brasil, líder en sistemas ERP y gestión empresarial.",
+      "en": "Largest technology company in Brazil, leader in ERP systems and business management."
+    }
+  },
+  {
+    "id": "clip",
+    "name": "Clip",
+    "category_ids": ["payments"],
+    "country_code": "AR",
+    "website": "https://clip.mx",
+    "year_founded": 2012,
+    "badges": { "open_source": false, "free_plan": true, "mercosul_hosted": true },
+    "description": {
+      "pt": "Terminal de pagamento móvel para pequenos negócios aceitarem cartões sem burocracia.",
+      "es": "Terminal de pago móvil para pequeños negocios que acepten tarjetas sin burocracia.",
+      "en": "Mobile payment terminal for small businesses to accept cards without red tape."
+    }
+  },
+  {
+    "id": "dlocal",
+    "name": "dLocal",
+    "category_ids": ["payments"],
+    "country_code": "UY",
+    "website": "https://dlocal.com",
+    "year_founded": 2016,
+    "badges": { "open_source": false, "free_plan": false, "mercosul_hosted": true },
+    "description": {
+      "pt": "Plataforma de pagamentos cross-border conectando merchants globais a mercados emergentes.",
+      "es": "Plataforma de pagos transfronterizos conectando merchants globales a mercados emergentes.",
+      "en": "Cross-border payments platform connecting global merchants to emerging markets."
+    }
+  },
+  {
+    "id": "tiendanube",
+    "name": "Tiendanube",
+    "category_ids": ["ecommerce"],
+    "country_code": "AR",
+    "website": "https://www.tiendanube.com",
+    "year_founded": 2010,
+    "badges": { "open_source": false, "free_plan": true, "mercosul_hosted": true },
+    "description": {
+      "pt": "Plataforma de e-commerce líder para criação de lojas online na América Latina (Nuvemshop na Argentina).",
+      "es": "Plataforma líder de e-commerce para creación de tiendas online en América Latina.",
+      "en": "Leading e-commerce platform for creating online stores in Latin America (Nuvemshop in Argentina)."
+    }
+  },
+  {
+    "id": "prex",
+    "name": "Prex",
+    "category_ids": ["fintech"],
+    "country_code": "UY",
+    "website": "https://www.prexcard.com",
+    "year_founded": 2016,
+    "badges": { "open_source": false, "free_plan": true, "mercosul_hosted": true },
+    "description": {
+      "pt": "Carteira digital uruguaia com cartão pré-pago, transferências e pagamentos móveis.",
+      "es": "Billetera digital uruguaya con tarjeta prepaga, transferencias y pagos móviles.",
+      "en": "Uruguayan digital wallet with prepaid card, transfers and mobile payments."
+    }
+  },
+  {
+    "id": "personal-pay",
+    "name": "Personal Pay",
+    "category_ids": ["fintech"],
+    "country_code": "AR",
+    "website": "https://www.personalpay.com.ar",
+    "year_founded": 2020,
+    "badges": { "open_source": false, "free_plan": true, "mercosul_hosted": true },
+    "description": {
+      "pt": "Carteira digital argentina para pagamentos, transferências e cashback.",
+      "es": "Billetera digital argentina para pagos, transferencias y cashback.",
+      "en": "Argentine digital wallet for payments, transfers and cashback."
+    }
+  },
+  {
+    "id": "pedidosya",
+    "name": "PedidosYa",
+    "category_ids": ["food-delivery"],
+    "country_code": "UY",
+    "website": "https://www.pedidosya.com",
+    "year_founded": 2009,
+    "badges": { "open_source": false, "free_plan": true, "mercosul_hosted": true },
+    "description": {
+      "pt": "Maior plataforma de delivery de comida do Uruguai, presente em vários países da América Latina.",
+      "es": "Mayor plataforma de delivery de comida de Uruguay, presente en varios países de América Latina.",
+      "en": "Largest food delivery platform in Uruguay, present in several Latin American countries."
+    }
+  },
+  {
+    "id": "zoop",
+    "name": "Zoop",
+    "category_ids": ["payments", "fintech"],
+    "country_code": "BR",
+    "website": "https://zoop.com.br",
+    "year_founded": 2013,
+    "badges": { "open_source": false, "free_plan": false, "mercosul_hosted": true },
+    "description": {
+      "pt": "Plataforma white-label de serviços financeiros para marketplaces e fintechs.",
+      "es": "Plataforma white-label de servicios financieros para marketplaces y fintechs.",
+      "en": "White-label financial services platform for marketplaces and fintechs."
+    }
+  },
+  {
+    "id": "take-blip",
+    "name": "Take Blip",
+    "category_ids": ["messaging", "marketing"],
+    "country_code": "BR",
+    "website": "https://www.take.net",
+    "year_founded": 1999,
+    "badges": { "open_source": false, "free_plan": true, "mercosul_hosted": true },
+    "description": {
+      "pt": "Plataforma de comunicação inteligente para empresas via WhatsApp, chat e redes sociais.",
+      "es": "Plataforma de comunicación inteligente para empresas vía WhatsApp, chat y redes sociales.",
+      "en": "Smart communication platform for businesses via WhatsApp, chat and social networks."
+    }
+  },
+  {
+    "id": "tembici",
+    "name": "Tembici",
+    "category_ids": ["ride-hailing"],
+    "country_code": "BR",
+    "website": "https://www.tembici.com.br",
+    "year_founded": 2010,
+    "badges": { "open_source": false, "free_plan": false, "mercosul_hosted": true },
+    "description": {
+      "pt": "Maior empresa de micromobilidade da América Latina com bikes compartilhadas.",
+      "es": "Mayor empresa de micromovilidad de América Latina con bicicletas compartidas.",
+      "en": "Largest micromobility company in Latin America with shared bikes."
+    }
+  },
+  {
+    "id": "wirecard-brasil",
+    "name": "Wirecard Brasil (Dock)",
+    "category_ids": ["payments", "fintech"],
+    "country_code": "BR",
+    "website": "https://dock.tech",
+    "year_founded": 2014,
+    "badges": { "open_source": false, "free_plan": false, "mercosul_hosted": true },
+    "description": {
+      "pt": "Infraestrutura de banking-as-a-service para emissão de cartões e processamento de pagamentos.",
+      "es": "Infraestructura de banking-as-a-service para emisión de tarjetas y procesamiento de pagos.",
+      "en": "Banking-as-a-service infrastructure for card issuing and payment processing."
+    }
+  },
+  {
+    "id": "mandae",
+    "name": "Mandaê",
+    "category_ids": ["ecommerce"],
+    "country_code": "BR",
+    "website": "https://www.mandae.com.br",
+    "year_founded": 2015,
+    "badges": { "open_source": false, "free_plan": false, "mercosul_hosted": true },
+    "description": {
+      "pt": "Plataforma de logística e envios para e-commerce com cotação e rastreio integrados.",
+      "es": "Plataforma de logística y envíos para e-commerce con cotización y rastreo integrados.",
+      "en": "E-commerce logistics and shipping platform with integrated quoting and tracking."
+    }
+  },
+  {
+    "id": "creditas",
+    "name": "Creditas",
+    "category_ids": ["fintech"],
+    "country_code": "BR",
+    "website": "https://www.creditas.com",
+    "year_founded": 2012,
+    "badges": { "open_source": false, "free_plan": false, "mercosul_hosted": true },
+    "description": {
+      "pt": "Plataforma de crédito com garantia oferecendo empréstimos com taxas mais baixas.",
+      "es": "Plataforma de crédito con garantía ofreciendo préstamos con tasas más bajas.",
+      "en": "Secured lending platform offering loans with lower interest rates."
+    }
+  }
+]

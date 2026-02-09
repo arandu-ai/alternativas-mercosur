@@ -1,0 +1,13 @@
+[
+  { "code": "BR", "name": { "pt": "Brasil", "es": "Brasil", "en": "Brazil" }, "flag": "🇧🇷", "type": "full" },
+  { "code": "AR", "name": { "pt": "Argentina", "es": "Argentina", "en": "Argentina" }, "flag": "🇦🇷", "type": "full" },
+  { "code": "UY", "name": { "pt": "Uruguai", "es": "Uruguay", "en": "Uruguay" }, "flag": "🇺🇾", "type": "full" },
+  { "code": "PY", "name": { "pt": "Paraguai", "es": "Paraguay", "en": "Paraguay" }, "flag": "🇵🇾", "type": "full" },
+  { "code": "BO", "name": { "pt": "Bolívia", "es": "Bolivia", "en": "Bolivia" }, "flag": "🇧🇴", "type": "full" },
+  { "code": "CL", "name": { "pt": "Chile", "es": "Chile", "en": "Chile" }, "flag": "🇨🇱", "type": "associate" },
+  { "code": "CO", "name": { "pt": "Colômbia", "es": "Colombia", "en": "Colombia" }, "flag": "🇨🇴", "type": "associate" },
+  { "code": "EC", "name": { "pt": "Equador", "es": "Ecuador", "en": "Ecuador" }, "flag": "🇪🇨", "type": "associate" },
+  { "code": "PE", "name": { "pt": "Peru", "es": "Perú", "en": "Peru" }, "flag": "🇵🇪", "type": "associate" },
+  { "code": "GY", "name": { "pt": "Guiana", "es": "Guyana", "en": "Guyana" }, "flag": "🇬🇾", "type": "associate" },
+  { "code": "SR", "name": { "pt": "Suriname", "es": "Surinam", "en": "Suriname" }, "flag": "🇸🇷", "type": "associate" }
+]

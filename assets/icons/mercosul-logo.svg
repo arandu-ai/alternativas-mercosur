@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="55 18 90 80">
+  <!-- Southern Cross stars (Pantone 286 C ≈ #0038A8) -->
+  <!-- Gamma Crucis (top) -->
+  <polygon points="100,38 102,32 108,32 103,28 105,22 100,25.5 95,22 97,28 92,32 98,32" fill="#0038A8"/>
+  <!-- Beta Crucis (left) -->
+  <polygon points="72,62 74,56 80,56 75,52 77,46 72,49.5 67,46 69,52 64,56 70,56" fill="#0038A8"/>
+  <!-- Delta Crucis (right) -->
+  <polygon points="128,62 130,56 136,56 131,52 133,46 128,49.5 123,46 125,52 120,56 126,56" fill="#0038A8"/>
+  <!-- Alpha Crucis (bottom) -->
+  <polygon points="100,82 102,76 108,76 103,72 105,66 100,69.5 95,66 97,72 92,76 98,76" fill="#0038A8"/>
+  <!-- Green curved horizon line (Pantone 347 C ≈ #009B48) -->
+  <path d="M 58,92 Q 100,75 142,92" stroke="#009B48" stroke-width="3.5" fill="none" stroke-linecap="round"/>
+</svg>
